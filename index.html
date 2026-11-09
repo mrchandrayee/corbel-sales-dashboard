@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0f1923">
+  <!-- Primary SEO -->
+  <title>Corbel Supply Co. — Sales Dashboard | mrchandrayee</title>
+  <meta name="description" content="A sleek, data-rich sales dashboard for Corbel Supply Co. with charts, KPIs, revenue analytics and product performance. Pure HTML, CSS & JavaScript.">
+  <meta name="author" content="mrchandrayee">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mrchandrayee.github.io/corbel-sales-dashboard/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mrchandrayee.github.io/corbel-sales-dashboard/">
+  <meta property="og:title" content="Corbel Supply Co. — Sales Dashboard | mrchandrayee">
+  <meta property="og:description" content="A sleek, data-rich sales dashboard for Corbel Supply Co. with charts, KPIs, revenue analytics and product performance. Pure HTML, CSS & JavaScript.">
+  <meta property="og:image" content="https://mrchandrayee.github.io/corbel-sales-dashboard/preview.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://mrchandrayee.github.io/corbel-sales-dashboard/">
+  <meta name="twitter:title" content="Corbel Supply Co. — Sales Dashboard | mrchandrayee">
+  <meta name="twitter:description" content="A sleek, data-rich sales dashboard for Corbel Supply Co. with charts, KPIs, revenue analytics and product performance. Pure HTML, CSS & JavaScript.">
+  <meta name="twitter:image" content="https://mrchandrayee.github.io/corbel-sales-dashboard/preview.png">
+  <meta name="twitter:creator" content="@mrchandrayee">
+
+  <!-- JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Corbel Supply Co. — Sales Dashboard",
+    "description": "A sleek, data-rich sales dashboard for Corbel Supply Co. with charts, KPIs, revenue analytics and product performance. Pure HTML, CSS & JavaScript.",
+    "url": "https://mrchandrayee.github.io/corbel-sales-dashboard/",
+    "author": { "@type": "Person", "name": "mrchandrayee", "url": "https://github.com/mrchandrayee" },
+    "applicationCategory": "WebApplication",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="side-rail">
+    <button class="rail active" data-view="Dashboard" title="Dashboard">⌂</button>
+    <button class="rail" data-view="Orders" title="Orders">▤</button>
+    <button class="rail" data-view="Products" title="Products">◇</button>
+    <button class="rail" data-view="Customers" title="Customers">♙</button>
+    <button class="rail" data-view="Analytics" title="Analytics">▥</button>
+    <button class="rail" data-view="Automations" title="Automations">⌁</button>
+    <div class="rail-bottom"><button class="rail" id="themeRail" title="Toggle theme">◐</button><button class="rail" title="Settings" id="settingsBtn">⚙</button></div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="brand"><div class="brand-icon">◩</div><b>Corbel Supply Co.</b></div>
+      <nav class="nav" id="nav">
+        <button class="active" data-view="Dashboard">Dashboard</button>
+        <button data-view="Orders">Orders <span class="count">14</span></button>
+        <button data-view="Products">Products</button>
+        <button data-view="Customers">Customers</button>
+        <button data-view="Messages">Messages <span class="count">3</span></button>
+        <button data-view="Analytics">Analytics</button>
+        <button data-view="Automations">Automations</button>
+      </nav>
+      <div class="top-right"><button class="live-pill"><i></i> 1,284 live now</button><button class="bell" id="bell">♧<em></em></button><button class="user">MR</button></div>
+    </header>
+    <div class="page-title-row"><div><div class="eyebrow" id="eyebrow">STORE PERFORMANCE</div><h1 id="pageTitle">Dashboard</h1><p id="pageDesc">Your store at a glance. Here's what's happening today.</p></div><div class="date-controls"><button class="date-btn" id="dateBtn">◷ &nbsp; October 2026, month to date⌄</button><button class="white-btn" id="fullAnalytics">↗ &nbsp; Full analytics</button><button class="dark-btn" id="exportBtn">↓ &nbsp; Export</button></div></div>
+    <section id="dashboardView">
+      <div class="segmented" id="dashSegments"><button class="selected" data-segment="Overview">Overview</button><button data-segment="Online">Online</button><button data-segment="In store">In store</button></div>
+      <section class="kpi-grid">
+        <article class="kpi dark-kpi"><div class="kpi-label">Active sales <span>ⓘ</span></div><div class="kpi-value">$48,320</div><div class="delta">↗ 8.2% <small>vs last month</small></div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><small class="kpi-foot">See orders →</small></article>
+        <article class="kpi"><div class="kpi-label">Revenue <span>ⓘ</span></div><div class="kpi-value">$39,500</div><div class="delta green">↗ 7.6% <small>vs last month</small></div><svg class="spark" viewBox="0 0 100 30"><path d="M0 22 L10 20 20 23 30 12 40 18 50 10 60 17 70 14 80 6 90 12 100 3"/></svg></article>
+        <article class="kpi"><div class="kpi-label">Units sold <span>ⓘ</span></div><div class="kpi-value">3,842</div><div class="delta green">↗ 6.4% <small>vs last month</small></div><div class="ring-small"><span>77%</span></div></article>
+        <article class="kpi"><div class="kpi-label">Conversion rate <span>ⓘ</span></div><div class="kpi-value">4.8%</div><div class="delta red">↘ 0.2% <small>vs last month</small></div><div class="vertical-bars"></div></article>
+      </section>
+      <section class="dashboard-grid">
+        <article class="panel performance"><div class="panel-head"><div><h3>Sales performance</h3><small>Across all sales channels</small></div><button class="dots">•••</button></div><div class="gauge"><svg viewBox="0 0 300 170"><path d="M35 145 A115 115 0 0 1 265 145" fill="none" stroke="var(--line2)" stroke-width="17" stroke-linecap="round"/><path d="M35 145 A115 115 0 0 1 225 48" fill="none" stroke="var(--accent)" stroke-width="17" stroke-linecap="round"/><g stroke="var(--muted)" stroke-width="2"><path d="M49 125l-8-4M75 75l-7-7M120 43l-2-10M180 39l3-10M231 71l7-7"/></g><circle cx="225" cy="48" r="7" fill="var(--text)"/></svg><div class="gauge-number">86 <small>+3%</small></div><div class="gauge-caption">of 100 points</div></div><p class="panel-note">Ahead of plan <b>+12%</b><br>Both channels beat last month. Online did most of the lifting.</p></article>
+        <article class="panel revenue-panel"><div class="panel-head"><div><h3>Revenue <small> $390,000 goal for the year</small></h3><div class="big-revenue">$37,163 <span>↗ 8.1%</span></div></div><div class="year-switch"><button>2025</button><button class="on">2026</button></div></div><div class="chart-legend"><span><i></i>This period</span><span><i></i>Previous period</span></div><div class="bar-chart" id="revenueChart"></div></article>
+        <article class="panel channels"><div class="panel-head"><div><h3>Online vs in store</h3><small>Revenue by channel</small></div><button class="dots">•••</button></div><div class="channel-total"><b>66%</b><span>online</span><b>34%</b><span>in store</span></div><div class="progress"><i></i></div><div class="channel-row"><span class="channel-icon">⌂</span><span><b>Online shop</b><small>382 orders · $63.78 average</small></span><strong>$24,344 <small class="up">+8.6%</small></strong></div><div class="channel-row"><span class="channel-icon store">▣</span><span><b>Main St · Harbor</b><small>150 orders · $85.36 average</small></span><strong>$12,819 <small class="up">+4.2%</small></strong></div></article>
+        <article class="panel orders-panel"><div class="panel-head"><div><h3>Recent orders</h3><small>Your latest customer activity</small></div><button class="text-btn" data-go="Orders">View all →</button></div><div id="recentOrders"></div></article>
+      </section>
+    </section>
+    <section id="analyticsView" class="hidden">
+      <div class="analytics-kpis">
+        <article class="kpi dark-kpi"><div class="kpi-label">Revenue</div><div class="kpi-value">$37,163</div><div class="delta">↗ 8.1% <small>vs previous</small></div></article>
+        <article class="kpi"><div class="kpi-label">Orders</div><div class="kpi-value">532</div><div class="delta green">↗ 7.7% <small>vs previous</small></div><svg class="spark" viewBox="0 0 100 30"><path d="M0 22L10 17 20 21 30 11 40 15 50 8 60 16 70 12 80 6 90 10 100 4"/></svg></article>
+        <article class="kpi"><div class="kpi-label">Average order value</div><div class="kpi-value">$69.87</div><div class="delta green">↗ 0.3% <small>vs previous</small></div></article>
+        <article class="kpi"><div class="kpi-label">Conversion</div><div class="kpi-value">4.53%</div><div class="delta green">↗ 0.04pt <small>vs previous</small></div></article>
+        <article class="kpi"><div class="kpi-label">Returning customers</div><div class="kpi-value">38.7%</div><div class="delta green">↗ 4.3pt <small>vs previous</small></div></article>
+      </div>
+      <div class="panel analytics-chart-panel"><div class="panel-head"><div><h3>Revenue over time</h3><small>Last 30 days, all channels</small></div><div class="segmented"><button>7D</button><button class="selected">30D</button><button>90D</button><button>12M</button></div></div><div class="analytics-line" id="analyticsLine"></div></div>
+      <div class="panel online-breakdown"><h3>Online vs in store</h3><div class="channel-total"><b>66%</b><span>online</span><b>34%</b><span>in store</span></div><div class="progress"><i></i></div><p>Online shop generated <b>$24,344</b> from 382 orders. Main St · Harbor generated <b>$12,819</b> from 150 orders.</p></div>
+    </section>
+    <section id="campaignView" class="hidden">
+      <div class="campaign-head"><div><h2>Spring Launch</h2><p>● Bath &amp; garden collection — online and both shops.</p><small>Due Nov 26, 2026 · in 34 days &nbsp; | &nbsp; 8 cards</small></div><button class="dark-btn" id="addCard">＋ Add card</button></div>
+      <div class="campaign-progress"><span>Show cards for</span><button class="selected">All</button><button>AB</button><button>JD</button><button>PT</button><button>TS</button><span class="progress-spacer"></span><b>25%</b><span>2 of 8 cards done</span></div>
+      <div class="kanban" id="kanban">
+        <div class="kanban-col"><div class="column-title">● To do <span>3</span><button>＋</button></div><div class="task-card"><small>Copy</small><b>Write product stories for 8 new pieces</b><div class="task-meta">◷ Due in 8 days <span>☷ 2</span></div></div><div class="task-card"><small>Buying</small><b>Order sage towel colourway</b><div class="task-meta">◷ Due in 6 days</div></div><div class="task-card"><small>Store</small><b>Prepare launch display checklist</b><div class="task-meta">◷ Due in 12 days</div></div></div>
+        <div class="kanban-col"><div class="column-title">● In progress <span>2</span><button>＋</button></div><div class="task-card"><small>Photo</small><b>Photo shoot: bath mat + throws</b><div class="task-meta">◷ Due in 3 days</div><div class="task-progress"><i style="width:65%"></i></div></div><div class="task-card"><small>Design</small><b>Landing page design</b><div class="task-meta">◷ Due in 9 days</div><div class="task-progress"><i style="width:35%"></i></div></div></div>
+        <div class="kanban-col"><div class="column-title">● Review <span>1</span><button>＋</button></div><div class="task-card"><small>Design</small><b>Packaging inserts, print proof</b><div class="task-meta">◷ Due tomorrow</div><div class="task-progress"><i style="width:90%"></i></div></div></div>
+        <div class="kanban-col done-col"><div class="column-title">● Done <span>2</span><button>＋</button></div><div class="task-card"><small>Ops</small><b>Confirm launch date with suppliers</b><div class="task-meta">✓ Oct 19</div><div class="task-progress"><i style="width:100%"></i></div></div><div class="task-card"><small>Buying</small><b>Pick hero product</b><div class="task-meta">✓ Oct 14</div><div class="task-progress"><i style="width:100%"></i></div></div></div>
+      </div>
+    </section>
+    <section id="genericView" class="hidden"><div class="panel generic-panel"><div class="panel-head"><div><h3 id="genericTitle">Orders</h3><small id="genericDesc">Manage your store activity</small></div><button class="dark-btn" id="genericAction">＋ Add new</button></div><div class="table-wrap"><table><thead><tr><th>REFERENCE</th><th>CUSTOMER</th><th>DATE</th><th>STATUS</th><th>AMOUNT</th></tr></thead><tbody id="genericRows"></tbody></table></div></div></section>
+    <footer>Corbel Supply Co. <span>·</span> Store operations <span class="footer-right">All systems operational <i></i></span></footer>
+  </main>
+</div>
+<div class="modal-backdrop" id="modalBackdrop"><div class="modal"><button class="modal-close" id="modalClose">×</button><small class="eyebrow">CORBEL SUPPLY CO.</small><h2 id="modalTitle">Add a task</h2><p id="modalDesc">Create a new item for your workspace.</p><label>Title<input id="modalInput" placeholder="Enter a title"></label><label>Category<select id="modalCategory"><option>Operations</option><option>Copy</option><option>Design</option><option>Buying</option><option>Photo</option></select></label><button class="dark-btn wide" id="modalSave">Save item →</button><p class="form-message" id="modalMessage"></p></div></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body></html>
